@@ -1,0 +1,5 @@
+{
+  "name": "JuzAmma Worksheet Generator",
+  "description": "An interactive web application to create and export Juz Amma worksheets for children, featuring a premium landing page and a customizable worksheet generator with PDF export capabilities.",
+  "requestFramePermissions": []
+}
